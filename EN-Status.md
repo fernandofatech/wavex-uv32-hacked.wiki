@@ -4,16 +4,16 @@ What each version has been through. "On a radio" means a UV-32 flashed over the 
 
 | Version | Base | How it was tested |
 | --- | --- | --- |
-| hx2 (hx-9.1.1) | WaveX 9.0 | **emulator only** |
+| hx2 (hx-9.1.1) | WaveX 9.0 | **yes, on a radio** |
 | hx1 (hx-9.0.1) | WaveX 9.0 | **yes, on a radio** |
 
 ## Site tools
 
 | Tool | State |
 | --- | --- |
-| Browser installer (backup, install, voice, Studio) | **not on a radio yet** |
+| Browser installer (backup, install, voice, Studio) | **tested on a radio** |
 | Channel editor: read, edit, export | tested on a computer (Node tests against `wx.py`) |
-| Channel editor: write to the radio | **not on a radio yet** (the same path as `wx.py channels`) |
+| Channel editor: write to the radio | **tested on a radio** (the same path as `wx.py channels`) |
 
 ## CI
 

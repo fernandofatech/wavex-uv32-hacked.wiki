@@ -4,16 +4,16 @@ O que cada versão já passou. "Num rádio" quer dizer um UV-32 gravado pelo cab
 
 | Versão | Base | Como foi testado |
 | --- | --- | --- |
-| hx2 (hx-9.1.1) | WaveX 9.0 | **só no emulador** |
+| hx2 (hx-9.1.1) | WaveX 9.0 | **sim, num rádio** |
 | hx1 (hx-9.0.1) | WaveX 9.0 | **sim, num rádio** |
 
 ## Ferramentas do site
 
 | Ferramenta | Estado |
 | --- | --- |
-| Assistente pelo navegador (backup, instalar, voz, Studio) | **ainda não num rádio** |
+| Assistente pelo navegador (backup, instalar, voz, Studio) | **testado num rádio** |
 | Editor de canais: ler, editar, exportar | testado no computador (testes em Node contra o `wx.py`) |
-| Editor de canais: gravar no rádio | **ainda não num rádio** (o mesmo caminho do `wx.py channels`) |
+| Editor de canais: gravar no rádio | **testado num rádio** (o mesmo caminho do `wx.py channels`) |
 
 ## CI
 
