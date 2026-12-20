@@ -1,0 +1,45 @@
+# Frequently asked questions
+
+## Can I go back to the Baofeng firmware?
+
+**No.** The UV-32 does not hand over a copy of the original firmware and there is no factory file to flash back. Once flashed, it stays on WaveX (any version).
+
+## What changes compared to WaveX?
+
+Brazilian transmit lock (144-148 and 430-440 MHz only), clean dark look, app list in four groups, home screen panel with signal history and next satellite, sky map for satellites, Bands, CW, Pager and SOS apps, scanning by band type, FM radio that comes back after a beep, faster Hunt and a startup with Beethoven. The games were removed. See [Releases](https://uv32.moretes.com/en/versoes.html).
+
+## Can other bands be unlocked?
+
+No. The lock is part of the firmware and no setting changes it. Anyone who needs the US bands can use the original WaveX. Outside Brazil? The lock is the same everywhere: you are responsible for following your own country's rules and your license privileges.
+
+## Do I need a license?
+
+To listen, no. To transmit, you need the amateur radio operator certificate and the callsign issued by Anatel. The "receive only" installation option leaves the radio unable to ever transmit.
+
+## Where do I put my callsign?
+
+In step 4 of the [assistant](https://uv32.moretes.com/en/instalar-navegador.html#passo-personalizar), or with `wx.py studio --call`. It stays only on your radio.
+
+## What about the Portuguese voice?
+
+Yes, optional. The Portuguese voice pack (`voz-ptbr.bin`, GPL-3.0) is in release hx-9.0.1 and goes to the radio in step 4 of the [assistant](https://uv32.moretes.com/en/instalar-navegador.html#voz) or with `python3 tools/wx.py --port PORTA voice voz-ptbr.bin`. The voice comes turned off: turn it on in <kbd>OK</kbd> › Settings › Speak.
+
+## Do my channels carry over?
+
+From WaveX 8.5+ to the Hacked Edition, yes: channels, zones, repeaters and Studio live in the memory chip and are not erased by flashing. From the factory firmware, no.
+
+## Does it work on the UV-5R, UV-5R Mini or UV-K5?
+
+No, only on the UV-32. For the UV-5R Mini there is the [UV-5R Mini Hacked Edition](https://mini.moretes.com/).
+
+## Has hx2 been tested on a radio?
+
+Not yet. hx2 passed the computer tests and an emulator that runs the firmware itself. The version tested on a UV-32 is hx1; see the [test status](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/EN-Status).
+
+## Why is the radio still in English after hx2?
+
+The language pack (`idiomas-hx.lng`) is missing. Send it with the [installer](https://uv32.moretes.com/en/instalar-navegador.html#idioma) or with `python3 tools/wx.py --port PORT lang idiomas-hx.lng`, then pick it in <kbd>OK</kbd> › Settings, page 9, Language. English needs no pack.
+
+---
+
+Previous: [Troubleshooting](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/EN-Manual-Problemas) · Next: [Glossary](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/EN-Manual-Glossario)
