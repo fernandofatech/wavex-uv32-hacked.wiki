@@ -4,9 +4,24 @@ Hold <kbd>PTT</kbd> and talk; release to listen. The name line turns red with th
 
 ## Where it transmits **HX**
 
-Only on **144 to 148 MHz** and **430 to 440 MHz**, the Brazilian amateur bands the UV-32 covers. The check is made on the frequency actually transmitted, with the repeater offset already applied. Airband, marine, services, PMR, FRS and everything else are **receive only**: PTT shows `No TX here` and the bottom panel says `RX only`.
+Only on amateur bands, those of the **region** chosen in <kbd>OK</kbd> › Settings › **Region** (since hx3). From the factory the region is **Brazil**: **144 to 148 MHz** and **430 to 440 MHz**. The check is made on the frequency actually transmitted, with the repeater offset already applied. Airband, marine, services, PMR, FRS and everything else are **receive only**: PTT shows `No TX here` and the bottom panel says `RX only`.
 
-The original WaveX also allows transmitting on 222-225 MHz, 420-450 MHz and GMRS. The Hacked Edition removes that on purpose, and no setting brings it back. Outside Brazil? The lock is the same everywhere: you are responsible for following your own country's rules and your license privileges.
+The original WaveX also allows GMRS and the factory range. The Hacked Edition keeps to the amateur bands of the region chosen, on purpose: GMRS and the factory range never come back.
+
+### Amateur region (hx3)
+
+The lock stays: the radio still transmits only inside amateur bands. **Region** only switches the table. Receive stays open.
+
+| Region | Transmits on |
+| --- | --- |
+| Brazil (factory default) | 144-148 and 430-440 MHz |
+| ITU R1 (Europe, Africa) | 144-146 and 430-440 MHz |
+| ITU R2 (the Americas) | 144-148, 222-225 and 420-450 MHz |
+| ITU R3 (Asia, Oceania) | 144-148 and 430-440 MHz |
+
+To change it: <kbd>OK</kbd> › Settings, page 9 (key <kbd>9</kbd>), the **Region** row. <kbd>P2</kbd> or <kbd>P1</kbd> pick; the bottom line shows, in orange, **Operate only with your licence**. <kbd>OK</kbd> confirms and saves. Leaving the row without <kbd>OK</kbd> keeps the old region. The check also applies to CW, DTMF, APRS and satellites. 50-54 MHz is not included: the UV-32 does not transmit there.
+
+No region, menu or password enables transmitting outside amateur bands, and WaveX's factory range is never offered. **Everyone operates within their own licence.**
 
 > **Note**
 >
@@ -45,7 +60,7 @@ Settings › **CTCSS** or **DCS**: receive and transmit tone on separate lines. 
 
 | Message | Why |
 | --- | --- |
-| `No TX here` | outside 144-148 and 430-440 MHz (offset included), or a receive-only channel |
+| `No TX here` | outside the amateur bands of the region chosen (offset included), or a receive-only channel |
 | `TX off: Settings > TX` | Settings › TX is Off |
 | `TX locked: this build` | firmware flashed as receive only |
 | `Busy` | busy lock on and there is a signal |

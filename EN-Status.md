@@ -4,6 +4,7 @@ What each version has been through. "On a radio" means a UV-32 flashed over the 
 
 | Version | Base | How it was tested |
 | --- | --- | --- |
+| hx3 (hx-9.2.0) | WaveX 9.0 | tested on the computer and in the emulator; not yet on a radio |
 | hx2 (hx-9.1.1) | WaveX 9.0 | **yes, on a radio** |
 | hx1 (hx-9.0.1) | WaveX 9.0 | **yes, on a radio** |
 

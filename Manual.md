@@ -24,7 +24,7 @@ Este manual cobre o **WaveX 9.0 Hacked Edition (hx1)** no Baofeng UV-32. A base 
 | [Tela inicial](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/Manual-Tela-inicial) | barra de cima, cartão, painel de baixo |
 | [Canais e VFO](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/Manual-Canais-e-vfo) | digitar frequência, canais, zonas, menu do canal |
 | [Varredura](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/Manual-Varredura) | varrer canais e VFO, pular, grupos de faixa |
-| [Transmitir](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/Manual-Transmitir) | a trava brasileira, repetidoras, tons, potência |
+| [Transmitir](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/Manual-Transmitir) | a trava e a região de radioamador, repetidoras, tons, potência |
 | [Lados A e B, rádio FM](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/Manual-Lados-e-fm) | dual watch, FM comercial, FM watch |
 | [Apps](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/Manual-Apps) | os 23 apps nos quatro grupos |
 | [Satélites](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/Manual-Satelites) | passagens, mapa do céu, Doppler, uplink |
