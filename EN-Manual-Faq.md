@@ -36,9 +36,9 @@ With the [Satellites on the radio](https://uv32.moretes.com/en/satelites.html) p
 
 No, only on the UV-32. For the UV-5R Mini there is the [UV-5R Mini Hacked Edition](https://mini.moretes.com/).
 
-## Has hx2 been tested on a radio?
+## Has the new version been tested on a radio?
 
-Not yet. hx2 passed the computer tests and an emulator that runs the firmware itself. The version tested on a UV-32 is hx1; see the [test status](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/EN-Status).
+Yes. hx3 (hx-9.2.1), hx2 and hx1 were tested on a real UV-32, besides the computer tests and the emulator that runs the firmware itself; see the [test status](https://github.com/fernandofatech/wavex-uv32-hacked/wiki/EN-Status).
 
 ## Why is the radio still in English after hx2?
 
